@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dharanidharan S | B.Com Student Portfolio</title>
+<meta name="description" content="Portfolio of Dharanidharan S, B.Com student at SRM Institute of Science and Technology.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0a0e27; --navy2:#111845; --card:#151b4a; --purple:#7c3aed; --violet:#a78bfa;
+  --text:#e8eaff; --muted:#a3a8d6; --line:rgba(167,139,250,.22);
+  --grad:linear-gradient(135deg,#4f46e5,#7c3aed 55%,#c084fc);
+  --display:'Sora','Segoe UI',system-ui,sans-serif; --body:'DM Sans','Segoe UI',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:var(--body);background:var(--navy);color:var(--text);line-height:1.7;font-size:17px;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1080px,92%);margin:0 auto}
+section{padding:96px 0}
+h2{font-family:var(--display);font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.2;margin-bottom:12px}
+.lead{color:var(--muted);max-width:60ch;margin-bottom:44px}
+.alt{background:linear-gradient(180deg,var(--navy),var(--navy2) 50%,var(--navy))}
+
+/* nav */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s}
+header.solid{background:rgba(10,14,39,.88);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:var(--display);font-weight:800;font-size:1.15rem;letter-spacing:.02em}
+.logo span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.links{display:flex;gap:28px;list-style:none;font-size:.95rem;color:var(--muted)}
+.links a{padding:6px 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.links a:hover,.links a.on{color:#fff;border-color:var(--violet)}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--text);width:44px;height:44px;border-radius:10px;font-size:1.3rem;cursor:pointer}
+
+/* hero */
+.hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;
+  background:radial-gradient(900px 600px at 85% 15%,rgba(124,58,237,.38),transparent 60%),radial-gradient(700px 500px at 5% 90%,rgba(79,70,229,.3),transparent 60%),var(--navy)}
+.orb{position:absolute;right:-120px;top:50%;width:520px;height:520px;border-radius:50%;
+  background:conic-gradient(from 0deg,#4f46e5,#7c3aed,#c084fc,#4f46e5);filter:blur(70px);opacity:.35;
+  transform:translateY(-50%);animation:spin 24s linear infinite}
+@keyframes spin{to{transform:translateY(-50%) rotate(360deg)}}
+.hero .wrap{position:relative;padding-top:60px}
+.hello{color:var(--violet);font-weight:500;margin-bottom:10px}
+.hero h1{font-family:var(--display);font-weight:800;line-height:1.02;font-size:clamp(2.6rem,9vw,6rem);letter-spacing:-.02em;
+  background:linear-gradient(120deg,#fff 30%,#c4b5fd 70%,#a78bfa);-webkit-background-clip:text;background-clip:text;color:transparent;
+  animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.role{font-size:clamp(1.1rem,2.6vw,1.5rem);margin:20px 0 8px;min-height:2.2em;color:#fff}
+.role b{color:var(--violet);font-weight:700}
+.caret{display:inline-block;width:2px;height:1.1em;background:var(--violet);vertical-align:-.15em;margin-left:3px;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.meta{color:var(--muted);max-width:52ch}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:999px;font-weight:700;font-family:var(--body);font-size:1rem;border:1.5px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn.pri{background:var(--grad);color:#fff;box-shadow:0 10px 30px rgba(124,58,237,.4)}
+.btn.pri:hover{transform:translateY(-3px);box-shadow:0 14px 36px rgba(124,58,237,.55)}
+.btn.sec{border-color:var(--line);color:var(--text);background:rgba(255,255,255,.03)}
+.btn.sec:hover{border-color:var(--violet);background:rgba(167,139,250,.1)}
+
+/* about / education */
+.grid2{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:start}
+.about p{color:var(--muted);margin-bottom:16px}
+.sub{font-family:var(--display);font-size:1.05rem;margin:26px 0 12px}
+.hero em{color:var(--violet);font-style:italic;display:inline-block;margin-top:8px}
+.facts{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;display:grid;gap:18px}
+.facts dt{font-size:.85rem;color:var(--violet);font-weight:700}
+.facts dd{font-weight:500}
+.timeline{position:relative;padding-left:30px;border-left:2px solid var(--line);display:grid;gap:30px}
+.tl{position:relative}
+.tl::before{content:"";position:absolute;left:-39px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--grad);box-shadow:0 0 0 5px var(--navy)}
+.tl h3{font-family:var(--display);font-size:1.15rem}
+.tl .when{color:var(--violet);font-size:.9rem;font-weight:500}
+.tl p{color:var(--muted)}
+
+/* skills */
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:26px 56px}
+.sk-top{display:flex;justify-content:space-between;font-weight:500;margin-bottom:8px}
+.sk-top span:last-child{color:var(--violet)}
+.bar{height:10px;background:rgba(255,255,255,.08);border-radius:999px;overflow:hidden}
+.fill{height:100%;width:0;background:var(--grad);border-radius:999px;transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
+
+/* projects */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:12px;transition:transform .25s,border-color .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);border-color:var(--violet);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.ico{width:52px;height:52px;border-radius:14px;background:var(--grad);display:grid;place-items:center;font-size:1.5rem}
+.card h3{font-family:var(--display);font-size:1.1rem}
+.card p{color:var(--muted);font-size:.95rem;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{font-size:.8rem;padding:4px 12px;border-radius:999px;background:rgba(167,139,250,.14);color:#d9ccff}
+
+/* objective + contact */
+.goal{background:var(--grad);border-radius:28px;padding:clamp(28px,5vw,56px);box-shadow:0 20px 60px rgba(124,58,237,.35)}
+.goal h2{margin-bottom:10px}
+.goal p{max-width:62ch;font-size:1.1rem;color:#f1ecff}
+.contact{text-align:center}
+.contact .lead{margin-inline:auto}
+.socials{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:30px}
+.soc{display:flex;align-items:center;gap:10px;padding:12px 22px;border:1px solid var(--line);border-radius:999px;background:var(--card);transition:transform .2s,border-color .2s}
+.soc:hover{transform:translateY(-3px);border-color:var(--violet)}
+.soc svg{width:20px;height:20px;fill:currentColor}
+footer{padding:30px 0;text-align:center;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+
+@media(max-width:820px){
+  section{padding:72px 0}
+  .burger{display:block}
+  .links{position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:0;background:rgba(10,14,39,.97);border-bottom:1px solid var(--line);max-height:0;overflow:hidden;transition:max-height .35s}
+  .links.open{max-height:420px}
+  .links a{display:block;padding:16px 4%;border:0}
+  .grid2,.skills{grid-template-columns:1fr}
+  .orb{width:340px;height:340px;right:-140px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <nav class="wrap">
+    <a href="#home" class="logo">DHARANI<span>DHARAN</span></a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    <ul class="links" id="links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="orb" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="hello">Hello, I&rsquo;m</p>
+    <h1>Dharanidharan S</h1>
+    <p class="role">B.Com student and aspiring business professional who loves <b id="typed"></b><span class="caret" aria-hidden="true"></span></p>
+    <p class="meta">SRM Institute of Science and Technology, Tamil Nadu, India.<br><em>Learning Today, Leading Tomorrow &ndash; Building Skills for a Better Business Future.</em></p>
+    <div class="cta">
+      <a href="#projects" class="btn pri">View my projects</a>
+      <button class="btn sec" id="cv">Download CV</button>
+      <a href="#contact" class="btn sec">Contact me</a>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="alt">
+  <div class="wrap grid2">
+    <div class="about reveal">
+      <h2>About me</h2>
+      <p>I am a B.Com student passionate about business, technology, management, and digital innovation. I enjoy learning new skills and developing my professional knowledge.</p>
+      <p>My interests span business development, accounting, digital business, and technology. I&rsquo;m always exploring opportunities in the business world and turning classroom ideas into real work, from accounting charts to a survey on digital payments.</p>
+      <h3 class="sub">Interests</h3>
+      <div class="tags"><span>Business Development</span><span>Entrepreneurship</span><span>Digital Marketing</span><span>Financial Management</span><span>Technology and Innovation</span></div>
+      <h3 class="sub">Strengths</h3>
+      <div class="tags"><span>Quick Learner</span><span>Problem-Solving</span><span>Teamwork</span><span>Time Management</span><span>Positive Attitude</span></div>
+    </div>
+    <dl class="facts reveal">
+      <div><dt>Name</dt><dd>Dharanidharan S</dd></div>
+      <div><dt>Qualification</dt><dd>B.Com Student</dd></div>
+      <div><dt>Year</dt><dd>First Year, Section C</dd></div>
+      <div><dt>College</dt><dd>SRM Institute of Science and Technology</dd></div>
+      <div><dt>Location</dt><dd>Tamil Nadu, India</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2 class="reveal">Education</h2>
+    <p class="lead reveal">Where I&rsquo;m studying and what I&rsquo;m working toward.</p>
+    <div class="timeline reveal">
+      <div class="tl">
+        <h3>Bachelor of Commerce (B.Com)</h3>
+        <div class="when">SRM Institute of Science and Technology &middot; First Year, Section C</div>
+        <p>Studying commerce with a focus on accounting, business management, and digital business, alongside Python programming.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="alt">
+  <div class="wrap">
+    <h2 class="reveal">Skills</h2>
+    <p class="lead reveal">A mix of business fundamentals and technical skills I keep improving.</p>
+    <div class="skills" id="skillList"></div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2 class="reveal">Projects</h2>
+    <p class="lead reveal">Academic and personal work that shows how I apply what I learn.</p>
+    <div class="cards">
+      <article class="card reveal"><div class="ico">&#128200;</div><h3>Business Management Chart</h3><p>A structured chart that maps how a business is organised and how its functions work together.</p><div class="tags"><span>Management</span><span>Planning</span></div></article>
+      <article class="card reveal"><div class="ico">&#129534;</div><h3>Accounting Chart</h3><p>A clear chart of accounts that organises assets, liabilities, income, and expenses.</p><div class="tags"><span>Accounting</span><span>Finance</span></div></article>
+      <article class="card reveal"><div class="ico">&#128179;</div><h3>Digital Payments Survey</h3><p>A survey on how people use digital payments, with findings on habits and trust.</p><div class="tags"><span>Research</span><span>Digital Business</span></div></article>
+      <article class="card reveal"><div class="ico">&#128187;</div><h3>Personal Portfolio Website</h3><p>This responsive website, built with HTML, CSS, and JavaScript to present my work.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="goal reveal">
+      <h2>Career objective</h2>
+      <p>To build a successful career in business and technology by improving my skills and gaining practical experience.</p>
+      <p style="margin-top:14px">My goal is to become a successful business professional and entrepreneur by continuously learning, developing new skills, and gaining practical experience.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2 class="reveal">Let&rsquo;s connect</h2>
+    <p class="lead reveal">Open to internships, projects, and conversations about business and technology.<br>WhatsApp: +91 80724 25140 &middot; Instagram: _itz_dhrxrxni_prvt</p>
+    <a class="btn pri reveal" href="https://wa.me/918072425140" target="_blank" rel="noopener">Message me on WhatsApp</a>
+    <div class="socials reveal">
+      <a class="soc" href="https://www.linkedin.com/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.800-2 4 0 4.800 2.600 4.800 6V21h-4v-5c0-1.200 0-2.800-1.700-2.800S13.500 14.500 13.500 16v5h-4z"/></svg>LinkedIn</a>
+      <a class="soc" href="https://wa.me/918072425140" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.600 15L2 22l5.200-1.400A10 10 0 1 0 12 2zm5.200 14.200c-.2.600-1.300 1.200-1.800 1.200-.5.100-1 .2-3.300-.7-2.800-1.200-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 1.900c.1.200.1.400 0 .5l-.4.600c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.4.100.6-.1l.8-1c.2-.2.400-.2.600-.1l1.800.9c.3.100.4.200.5.300.1.200.1.800-.1 1.400z"/></svg>WhatsApp</a>
+      <a class="soc" href="https://github.com/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 .5a11.500 11.500 0 0 0-3.600 22.400c.6.100.8-.2.8-.6v-2c-3.200.7-3.900-1.500-3.900-1.500-.5-1.300-1.300-1.700-1.300-1.700-1-.7.100-.7.100-.7 1.200.1 1.800 1.200 1.800 1.200 1 1.800 2.700 1.300 3.300 1 .1-.8.400-1.300.7-1.600-2.600-.3-5.300-1.300-5.300-5.700 0-1.300.5-2.300 1.200-3.100-.1-.3-.5-1.500.1-3.100 0 0 1-.3 3.200 1.200a11 11 0 0 1 5.800 0c2.200-1.500 3.200-1.200 3.200-1.200.6 1.600.2 2.800.1 3.100.7.800 1.200 1.800 1.200 3.100 0 4.400-2.700 5.400-5.300 5.700.4.400.8 1.100.8 2.200v3.200c0 .4.200.7.800.6A11.500 11.500 0 0 0 12 .5z"/></svg>GitHub</a>
+      <a class="soc" href="https://www.instagram.com/_itz_dhrxrxni_prvt" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3.500a4.500 4.500 0 1 1 0 9 4.500 4.500 0 0 1 0-9zm0 2a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5zM17.500 5.500a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>Instagram</a>
+      <a class="soc" href="mailto:yourname@example.com"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.200L4.500 7v1.300l7.500 5.200 7.500-5.200V7z"/></svg>Email</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>&copy; <span id="yr"></span> Dharanidharan S &middot; Built with HTML, CSS, and JavaScript</footer>
+
+<script>
+// Edit these skill levels to match your own confidence
+const skills=[["Python Programming",70],["Communication Skills",90],["Project Management",80],["Digital Business",85],["Accounting",85],["Business Development",80]];
+const list=document.getElementById('skillList');
+list.innerHTML=skills.map(([n,v])=>`<div class="reveal"><div class="sk-top"><span>${n}</span><span>${v}%</span></div><div class="bar" role="progressbar" aria-label="${n}" aria-valuenow="${v}" aria-valuemin="0" aria-valuemax="100"><div class="fill" data-w="${v}"></div></div></div>`).join('');
+
+// Scroll reveal + progress bars
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting)return;
+  e.target.classList.add('in');
+  const f=e.target.querySelector('.fill'); if(f)f.style.width=f.dataset.w+'%';
+  io.unobserve(e.target);
+}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+// Header state + active link
+const header=document.querySelector('header');
+const navLinks=[...document.querySelectorAll('.links a')];
+const secs=navLinks.map(a=>document.querySelector(a.getAttribute('href')));
+addEventListener('scroll',()=>{
+  header.classList.toggle('solid',scrollY>40);
+  let cur=0; secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<=120)cur=i});
+  navLinks.forEach((a,i)=>a.classList.toggle('on',i===cur));
+},{passive:true});
+
+// Mobile menu
+const burger=document.getElementById('burger'),links=document.getElementById('links');
+burger.onclick=()=>{const o=links.classList.toggle('open');burger.setAttribute('aria-expanded',o)};
+links.onclick=e=>{if(e.target.tagName==='A'){links.classList.remove('open');burger.setAttribute('aria-expanded',false)}};
+
+// Typing line
+const words=["business","technology","management","digital innovation"];
+const t=document.getElementById('typed');
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){t.textContent=words.join(', ')}
+else{let w=0,c=0,del=false;(function tick(){
+  const s=words[w];t.textContent=s.slice(0,c);
+  if(!del&&c===s.length){del=true;return setTimeout(tick,1400)}
+  if(del&&c===0){del=false;w=(w+1)%words.length}
+  c+=del?-1:1;setTimeout(tick,del?45:90);
+})()}
+
+// Download CV (generates a simple CV file; swap for a link to your own PDF when ready)
+document.getElementById('cv').onclick=()=>{
+  const html=`<!DOCTYPE html><html><head><meta charset="utf-8"><title>Dharanidharan S - CV</title><style>body{font-family:Arial,sans-serif;max-width:720px;margin:40px auto;line-height:1.6;color:#111}h1{margin:0}h2{border-bottom:2px solid #7c3aed;padding-bottom:4px;margin-top:28px}</style></head><body><h1>Dharanidharan S</h1><p>B.Com Student | Aspiring Business Professional<br>SRM Institute of Science and Technology, First Year (Section C)<br>Tamil Nadu, India<br>WhatsApp: +91 8072425140 | Instagram: _itz_dhrxrxni_prvt</p><h2>Career Objective</h2><p>To build a successful career in business and technology by improving my skills and gaining practical experience.</p><h2>Interests</h2><p>Business Development, Entrepreneurship, Digital Marketing, Financial Management, Technology and Innovation</p><h2>Strengths</h2><p>Quick Learner, Problem-Solving, Teamwork, Time Management, Positive Attitude</p><h2>Education</h2><p>Bachelor of Commerce (B.Com), SRM Institute of Science and Technology</p><h2>Skills</h2><ul>${skills.map(s=>`<li>${s[0]}</li>`).join('')}</ul><h2>Projects</h2><ul><li>Business Management Chart</li><li>Accounting Chart</li><li>Digital Payments Survey</li><li>Personal Portfolio Website</li></ul></body></html>`;
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));
+  a.download='Dharanidharan_S_CV.html';a.click();URL.revokeObjectURL(a.href);
+};
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
